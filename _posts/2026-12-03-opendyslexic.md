@@ -13,3 +13,24 @@ Does it help? Depends on the reader. In one study, elementary students with dysl
 Here’s how I’d try it. Take a paragraph you actually need to read. Make a second copy, switch that copy to OpenDyslexic, and leave the size and line spacing alone. Read both. Which one would you keep? “I like my usual font” is a perfectly good answer.
 
 And if you build software, put that choice somewhere people can find it and remember what they picked. Nobody should have to explain their reading history to change a font.
+
+
+## See the difference
+
+<style>
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@5.2.5/files/opendyslexic-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+.od-comparison p { font-size: 1.25rem; line-height: 1.7; }
+.od-comparison .od-sample { font-family: 'OpenDyslexic', sans-serif; }
+</style>
+
+<div class="od-comparison">
+<strong>Usual site font</strong>
+<p>Pack the blue quilt and drop the bag by the door.</p>
+<strong>OpenDyslexic</strong>
+<p class="od-sample">Pack the blue quilt and drop the bag by the door.</p>
+</div>
