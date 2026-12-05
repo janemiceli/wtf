@@ -4,7 +4,7 @@ title: "Bluesky had me at DNS"
 permalink: /2026/12/04/bluesky-at-protocol.html
 ---
 
-Apparently the way to get me interested in a social network is to tell me I can use a DNS record. I could make my Bluesky handle **@jane.wtf** by putting a record on this domain that points to my account. If you already know this blog, you’d have a pretty good way to tell which Jane you found. Finally, a social use for the part of my brain that cares about DNS.
+Apparently the way to get me interested in a social network is to tell me I can use a DNS record. My Bluesky handle is **jane.wtf**. If you already know this blog, you can tell which Jane you found. Finally, a social use for the part of my brain that cares about DNS.
 
 That works because Bluesky is built on the **Authenticated Transfer Protocol**, or **atproto**. My handle is the name people read. Underneath it, my account has a stable identifier. When someone follows me, the follow points to that identifier. I could change my handle and they’d still be following me. The protocol even supports moving an account to a different hosting provider while keeping that identifier. As someone who works on infrastructure, I like having an answer to “what happens if we need to move?” before moving day. [How identity works on atproto](https://atproto.com/guides/identity)
 
