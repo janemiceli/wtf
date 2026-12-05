@@ -25,6 +25,8 @@ And if you build software, put that choice somewhere people can find it and reme
   font-display: swap;
 }
 .od-comparison p { font-size: 1.25rem; line-height: 1.7; }
+.post-content > p { line-height: 1.75; }
+.post-content > p,
 .od-comparison .od-sample { font-family: 'OpenDyslexic', sans-serif; }
 </style>
 
