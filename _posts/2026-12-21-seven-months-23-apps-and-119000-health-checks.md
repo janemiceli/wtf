@@ -30,6 +30,8 @@ Over the summer and fall, the apps grew up. I built a portfolio with interactive
 
 ## Struggle #1: Cost hides in the things that never sleep
 
+**Total spent on Lovable: $450 USD.** I tallied 14 paid receipts from July 22 through December 21, 2026: $300 in subscriptions and plan upgrades, plus $150 in credit top-ups. That's about $19.57 per app across all 23 apps. This is what I actually paid Lovable, not the cost of my time, separate domains, or any other services.
+
 In November I asked a simple question: *how much do I need to budget just to keep my sites running?*
 
 Static sites cost nothing to keep up. But each backend database that stayed on around the clock cost about **56 credits a month**. With AI calls on top, I needed **around 270–300 credits a month** just to keep the lights on, before building anything new.
